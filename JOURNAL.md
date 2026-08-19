@@ -1,1 +1,3 @@
-[19-08-2026]: Finding perfect motor for Force Feedback.
+19-08-2026: (Time spent - 2 hr)
+- Finding perfect motor for Force Feedback.
+- making budget list of whats needed and whats not.
