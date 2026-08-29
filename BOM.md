@@ -1,8 +1,7 @@
 # Bill of Materials (BOM) — DIY 8–10 Nm Direct Drive FFB Steering Wheel
 
-**Target Budget:** ~Rs. 13,000 – 17,000 INR (~$160 – $210 USD)  
-**Architecture:** FFBeast / Open-Source FOC (Hoverboard BLDC Motor + ODESC/ODrive Clone)  
-**Target Torque:** 8–12 Nm Peak Direct Drive (Zero Gears / Zero Belts)
+**Target Budget:** ~$160 – $210 USD 
+**Target Torque:** 8–12 Nm Peak Direct Drive
 
 ---
 
