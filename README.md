@@ -16,3 +16,4 @@ To make this thing, I chose a fully custom PCB way (since by that I can only bui
 - Resistors (x8)
 - Capacitors (x9)
 - Q_NMOS_GDS (x6) - MOSFETS, for BLDC phasing
+- A1102 (x2) - Hall effect sensors
